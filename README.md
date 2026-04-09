@@ -16,9 +16,8 @@
 - **অন্যান্য:** Micro-task Expert, Digital Verification Troubleshooting
 
 ### 📊 GitHub পরিসংখ্যান (GitHub Stats)
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=djkhalilraj1&show_icons=true&theme=radical)
+![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=djkhalilraj1&show_icons=true&theme=radical&include_all_commits=true&count_private=true)
 
----
 
 ### 🤝 আমার সাথে যুক্ত হোন (Connect with Me)
 [LinkedIn]https://www.linkedin.com/in/ibrahim-khalil-0415b63b8  [Facebook]https://www.facebook.com/Djkhalilraj.1 - [twitter https://x.com/djkhalilraj is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
