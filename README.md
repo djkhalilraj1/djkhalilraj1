@@ -16,7 +16,7 @@
 - **অন্যান্য:** Micro-task Expert, Digital Verification Troubleshooting
 
 ### 📊 GitHub পরিসংখ্যান (GitHub Stats)
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=djkhalilraj 1&show_icons=true&theme=radical)
+![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=djkhalilraj1&show_icons=true&theme=radical)
 
 ---
 
