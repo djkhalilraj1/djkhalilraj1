@@ -21,7 +21,7 @@
 ---
 
 ### 🤝 আমার সাথে যুক্ত হোন (Connect with Me)
-[LinkedIn](user name djkhalilraj)- [Facebook]https://www.facebook.com/Djkhalilraj.1- [twitter https://x.com/djkhalilraj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[LinkedIn]https://www.linkedin.com/in/ibrahim-khalil-0415b63b8  [Facebook]https://www.facebook.com/Djkhalilraj.1 - [twitter https://x.com/djkhalilraj is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
